@@ -1,0 +1,7 @@
+HLA Objects are published and sent to a federation. The attributes describing them can be updated, especially the Spatial Attributes responsible to describe their position. Once sent to the federation, an object can be requested at any time from other federates at a later time.
+
+Interactions, contrary to objects, disappear when they are sent. A weapon fire cannot be altered or requested after it was sent. Another difference is that interactions use Parameters rather than Attributes to describe their contents. 
+
+These differences create a need for different implementations of TestSuites. Entity TestSuites can connect to an existing federation where Entities are already published and then subscribe to these Entities. A TestSuite can then request the attributes of these entities at three different times for three different testcases.
+
+Interaction TestSuites, however,  need to be connected to the federation and subscribed when these interactions are published and sent. If the TestSuite is not connected to a federation and listening when the interaction is sent, then it is lost. Due to this, an Interaction TestSuite cannot easily contain multiple testcases focussed on different elements of a same WeaponFire Interaction for example. Since each testcase runs independantly, the first testcase cannot relay the detected WeaponFire to a second testcase. Furthermore, each testcases need to be ready and listening when the Interaction occurs.
