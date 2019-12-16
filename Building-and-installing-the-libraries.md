@@ -9,7 +9,7 @@ Steps:
 and replacing them with Pitch dependencies: 
 ![Add](https://github.com/IVCTool/models-encoders/blob/master/image.png) 
 
-2) Build/compile the project. From the main model-encoders/ folder, run:
+2) Build/compile the project. From the main models-encoders/ folder, run:
 gradlew build
 
 3) Install the libraries to make them accessible to the other projects. From the same model-encoders folder, run:
