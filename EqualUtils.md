@@ -2,4 +2,4 @@ This project contains a java class named EqualUtils, used by the TestSuites to d
 
 To fix this situation, the implemented equals method for the developed Grim-Rpr classes (BaseEntities, WeaponFires and MunitionDetonation) only check equality on the attributes and parameters that are integers and Strings rather than on spatial element.
 
-Checking spatial elements is reserved to other classes; BaseEntityEqualUtils, WeaponFireEqualUtils and MunitionDetonationEqualUtils. These classes are given threshold values for the different parameters. Any difference under this thresholds is considered to be negligible. These thresholds are given as config values in the TC.param file.
+Checking spatial elements is reserved to other classes; BaseEntityEqualUtils, WeaponFireEqualUtils and MunitionDetonationEqualUtils. These classes are given threshold values for the different parameters. Any difference under this threshold is considered to be negligible. These thresholds are given as config values in the TC.param file.
